@@ -12,5 +12,9 @@
 
 |      **Action**      | **Member(s)**    | **Deadline**   |
 |     :---:        |     :---:    |     :---:  |
-| Coding Standards |    `MWI`, `ER`   | 09/07/2025 |
-| Documentation Tools | `SMH`, `NR`   | 09/07/2025 |
+| Coding Standards |    `MWI`, `ER`   | **09/07/2025** |
+| Documentation Tools | `SMH`, `NR`   | **09/07/2025** |
+
+
+
+[MeetingMinutes#1_FINAL.pdf](https://github.com/user-attachments/files/21147143/MeetingMinutes.1_FINAL.pdf)
