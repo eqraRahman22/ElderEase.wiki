@@ -320,12 +320,15 @@ Elderly Person
 ### 3.1.2 Family Member  
 
 **As a**  
-Registered Family Member,  
+
+Registered Family Member, 
 
 **I want**  
+
 To monitor the caregiving services being delivered to my elderly relative,  
 
 **So that**  
+
 I can ensure the caregiver is performing assigned duties, track health updates, and receive timely emergency alerts to respond appropriately when needed.  
 
 **Confirmation:**  
@@ -348,7 +351,46 @@ The system shall:
 - If the Family Member’s login fails up to 3 consecutive attempts, after which the system shall display a message: “Too many failed attempts. Please wait and try again after 5 minutes.”  
 - If the Family Member’s account is inactive, unverified, or not authorized the system shall restrict access to the caregiving monitoring features and display a message: “Access denied. Please contact the Admin.”  
 - If caregiving logs are not submitted by the caregiver, the Family Member is shown a message indicating "No updates available."  
-- If an emergency alert is sent but not acknowledged by the Family Member, the system may send a repeated alert after a fixed interval.  
+- If an emergency alert is sent but not acknowledged by the Family Member, the system may send a repeated alert after a fixed interval. 
+
+
+
+
+**As a**
+
+Registered Family Member,
+
+**I want**
+
+To search for and request a caregiver based on required qualifications and availability,
+
+**So that**
+
+I can ensure my elderly relative is matched with a suitable caregiver who meets their care needs.
+
+**Confirmation:**
+
+By accessing the caregiver search function, the Family Member can:
+
+- Use filters to search for caregivers based on skills, availability, and other selectable preferences.
+- View caregiver profiles, including qualifications, availability, and care preferences.
+- Send a request to the selected caregiver for assignment.
+- Receive a notification upon confirmation that the caregiver has accepted the request and been assigned.
+
+The system shall:
+
+- Display a list of matching caregivers based on the selected filters.
+- Allow the Family Member to request a caregiver directly from their profile.
+- Notify both the Family Member and the Caregiver when a match request is successfully confirmed by the caregiver.
+- Update the caregiver schedule and dashboard to reflect the assignment.
+
+**Failure:**
+
+- If no caregivers match the selected criteria, the system shall display: “No available caregivers match your selected preferences.”
+- If the Family Member tries to send a request without completing required profile fields (e.g., care needs, location), the system shall prompt: “Please complete the mandatory care requirements before requesting a caregiver.”
+- If the caregiver is no longer available when the request is sent, the system shall display: “This caregiver is NOT available for your selected time slot.”
+- If a request fails due to a system error, the system shall offer a retry option and display: “Something went wrong. Please try again later or contact the Customer Care.”
+ 
 
 ---
 
