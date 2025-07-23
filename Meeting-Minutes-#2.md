@@ -1,5 +1,5 @@
 # Date, Time and Location
-`06 July 2025` `11:30 PM - 11:50 PM` `Discord`
+`15 July 2025` `11:30 PM - 12:00 AM` `Discord`
 
 # Attendees
 `Mohammad Wasique Iqbal (MWI)`, `Eqra Rahman (ER)`, `Md. Siam Hossain (SMH)`, `Nazib Riasat (NR)`
