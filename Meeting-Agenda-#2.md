@@ -2,7 +2,7 @@
 `15 July 2025` `11:30 PM` `Discord`
 
 # Meeting Chair and Note Taker
-`Eqra Rahman (ER)` `Md. Siam Hossain (SMH)`
+`Eqra Rahman (ER)` and `Md. Siam Hossain (SMH)`
 
 # Information Updates/Reminders
 * By 19th of July we will update the git wiki according to received feedbacks & by 
