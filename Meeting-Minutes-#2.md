@@ -5,7 +5,7 @@
 `Mohammad Wasique Iqbal (MWI)`, `Eqra Rahman (ER)`, `Md. Siam Hossain (SMH)`, `Nazib Riasat (NR)`
 
 # Decisions 
-* Team members agreed to complete SDS by 22nd of July. . 
+* Team members agreed to complete SDS by 22nd of July.
 * `Nazib Riasat (NR)` have created Trello Board regarding SDS & added everyone on 
 that Board. 
 
