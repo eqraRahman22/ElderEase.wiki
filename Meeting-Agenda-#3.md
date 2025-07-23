@@ -11,7 +11,7 @@
 * Decision about dividing tasks regarding SDS. 
 
 # General Items 
-* Allocate one team member to check Use Case Diagram for the proposed system
+* Allocate one team member to check Use Case Diagram for the proposed system.
 
 
 [Meeting Agenda #3.pdf](https://github.com/user-attachments/files/21391885/Meeting.Agenda.3.pdf)
