@@ -10,7 +10,7 @@
 * `Mohammad Wasique Iqbal (MWI)` agreed to complete Class Diagram by 23rd of July.
 * `Md. Siam Hossain (SMH)` agreed to complete Use Case Diagram by 23rd of July.
 * `Nazib Riasat (NR)` agreed to complete Sequence Diagram by 23rd of July.
-* `Md. Siam Hossain` have created 4 Trello Boards regarding 4 Diagrams included in the SDS & added everyone on those Boards. 
+* `Md. Siam Hossain (SMH)` have created 4 Trello Boards regarding 4 Diagrams included in the SDS & added everyone on those Boards. 
 
 # Actions
 
@@ -23,3 +23,4 @@
 
 
 
+[Meeting Minutes #4.pdf](https://github.com/user-attachments/files/21392347/Meeting.Minutes.4.pdf)
