@@ -1,4 +1,4 @@
-# 11,  Time and Location
+# Time and Location
 `11 July 2025` `12:30 PM - 1111__8 PM` `Discord`
 
 # Attendees
