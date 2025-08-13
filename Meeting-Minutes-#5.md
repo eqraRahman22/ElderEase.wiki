@@ -13,7 +13,7 @@
 
 |      **Action**      | **Member(s)**    | **Deadline**   |
 |     :---:        |     :---:    |     :---:  |
-| Implementation of Features using Django |   'MWI', `ER`, `SMH`, `NR`  | 12/08/2025 |
+| Implementation of Features using Django |   `'MWI'`, `ER`, `SMH`, `NR`  | 12/08/2025 |
 
 
 [Meeting Minutes #4.pdf](https://github.com/user-attachments/files/21392347/Meeting.Minutes.4.pdf)
