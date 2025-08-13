@@ -1,5 +1,5 @@
 # Date Time and Platform
-`0 August 2025` `10:30 PM` `Discord`
+`09 August 2025` `10:30 PM` `Discord`
 
 # Meeting Chair and Note Taker
 `Eqra Rahman (ER)` 
